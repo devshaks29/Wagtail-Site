@@ -1,0 +1,762 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osbix - Digital Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Custom scrollbar for clean look */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+    </style>
+</head>
+<body class="antialiased text-slate-600 bg-white">
+
+    <!-- Navbar -->
+    <header class="bg-[#050814] text-white py-5">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full border-4 border-yellow-400 border-t-emerald-400 border-r-blue-500 border-b-purple-500 rotate-45"></div>
+                <span class="text-2xl font-semibold tracking-tight">osbix</span>
+            </div>
+            
+            <nav class="hidden lg:flex items-center gap-10 text-sm font-medium text-slate-300">
+                <a href="#" class="hover:text-white transition-colors">Home</a>
+                <a href="#" class="hover:text-white transition-colors">Services</a>
+                <a href="#" class="hover:text-white transition-colors">Industries</a>
+                <a href="#" class="hover:text-white transition-colors">Blog</a>
+                <a href="#" class="hover:text-white transition-colors">About Us</a>
+            </nav>
+
+            <a href="#" class="bg-[#FACC15] text-black px-6 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 hover:bg-yellow-300 transition-colors">
+                <i data-lucide="phone" class="w-4 h-4" stroke-width="1.5"></i>
+                Contact
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-[#050814] text-white pt-12 pb-24 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Left Content -->
+            <div class="z-10">
+                <p class="text-emerald-400 text-xs font-semibold uppercase tracking-wider mb-4">Don't change your business, change your software</p>
+                <h1 class="text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.1] mb-6">
+                    Tailored Digital Solutions to Cut Costs &amp; <br>
+                    <span class="text-emerald-400">Maximize</span> Profits
+                </h1>
+                <p class="text-lg text-slate-400 mb-10 max-w-lg leading-relaxed">
+                    We analyze your business case, identify growth opportunities, and deliver high-performance software guaranteed to bring measurable results or you don't pay.
+                </p>
+                <a href="#" class="inline-flex items-center gap-2 bg-emerald-400 text-[#050814] px-8 py-3.5 rounded-full text-sm font-semibold hover:bg-emerald-300 transition-colors">
+                    Boost Your Profits Now
+                    <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+                </a>
+            </div>
+
+            <!-- Right Image/Graphics -->
+            <div class="relative flex justify-center lg:justify-end">
+                <!-- Background Blobs -->
+                <div class="absolute top-10 left-10 w-64 h-64 bg-yellow-400 rounded-full blur-3xl opacity-20"></div>
+                <div class="absolute bottom-0 right-10 w-72 h-72 bg-emerald-500 rounded-full blur-3xl opacity-20"></div>
+
+                <div class="relative w-full max-w-md">
+                    <!-- Composition -->
+                    <div class="absolute -right-4 -top-12 z-20 bg-emerald-400 text-[#050814] p-4 rounded-2xl shadow-lg transform rotate-3">
+                        <div class="text-xs font-semibold mb-1">In cost savings</div>
+                        <div class="text-2xl font-bold tracking-tight">$10M+</div>
+                    </div>
+
+                    <div class="relative z-10 flex items-end">
+                        <div class="w-64 h-80 rounded-t-[100px] rounded-b-[100px] overflow-hidden border-4 border-yellow-400 bg-yellow-100 mr-[-40px] z-10 relative">
+                             <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;q=80&amp;w=600" alt="Woman with laptop" class="w-full h-full object-cover">
+                        </div>
+                        <div class="w-60 h-60 rounded-full bg-[#1e293b] border-8 border-[#050814] flex items-center justify-center relative z-0 overflow-hidden shadow-2xl">
+                            <!-- Simulated Dashboard UI -->
+                            <div class="text-center p-4">
+                                <div class="w-12 h-12 rounded-full border-4 border-emerald-500 border-t-transparent mx-auto mb-2"></div>
+                                <div class="text-xs text-slate-400">Analytics</div>
+                                <div class="text-white font-bold text-lg">$16,725.00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                     <!-- Badge -->
+                     <div class="absolute bottom-10 left-0 bg-[#0F172A] p-4 rounded-xl border border-slate-700 shadow-xl z-30 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center text-white font-bold text-xs">95%</div>
+                        <div>
+                            <div class="text-white font-bold text-lg leading-none">500+ <span class="text-sm font-normal text-slate-400">Hours</span></div>
+                            <div class="text-xs text-slate-400">Saved for clients</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Strip -->
+    <div class="bg-white py-12 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-8">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center shrink-0">
+                    <i data-lucide="lightbulb" class="w-6 h-6" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-slate-900 text-base">Opportunity Analysis</h3>
+                    <p class="text-sm text-slate-500 mt-1">We find the best tech fit for your business.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center shrink-0">
+                    <i data-lucide="check-circle-2" class="w-6 h-6" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-slate-900 text-base">Guaranteed ROI</h3>
+                    <p class="text-sm text-slate-500 mt-1">No results? You don't pay.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center shrink-0">
+                    <i data-lucide="ban" class="w-6 h-6" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-slate-900 text-base">No Hidden Fees</h3>
+                    <p class="text-sm text-slate-500 mt-1">Clear pricing, no surprises.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Grid -->
+    <section class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Our Services</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">How We Can Help You</h2>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                <div class="w-14 h-14 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-center shrink-0">
+                    <i data-lucide="monitor" class="w-7 h-7 text-slate-700" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900 mb-2">Software Development</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Custom-built software solutions designed to fit your unique business needs, streamline operations, and maximize efficiency. We develop scalable and secure applications.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                <div class="w-14 h-14 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-center shrink-0">
+                    <i data-lucide="smartphone" class="w-7 h-7 text-slate-700" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900 mb-2">Mobile App Development</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Engaging, high-performance mobile apps for iOS and Android that enhance customer experience, improve productivity, and drive revenue.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                <div class="w-14 h-14 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-center shrink-0">
+                    <i data-lucide="layout-grid" class="w-7 h-7 text-slate-700" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900 mb-2">Web App Development</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Robust and user-friendly web applications tailored for customer-facing platforms. We ensure top-notch security, speed, and functionality.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm flex gap-6 hover:shadow-md transition-shadow">
+                <div class="w-14 h-14 bg-slate-50 border border-slate-200 rounded-lg flex items-center justify-center shrink-0">
+                    <i data-lucide="refresh-cw" class="w-7 h-7 text-slate-700" stroke-width="1.5"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900 mb-2">Robotic Process Automation (RPA)</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Automate repetitive tasks and boost productivity with AI-powered RPA solutions. Reduce human error, cut down operational costs, and free up your team.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid Page CTA -->
+    <section class="bg-[#050814] py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Left Image Composite -->
+            <div class="relative h-96 flex items-center justify-center lg:justify-start">
+                <div class="absolute left-0 bottom-0 w-40 h-40 bg-orange-400 rounded-full blur-sm opacity-90 mix-blend-screen z-0"></div>
+                <div class="absolute right-20 top-0 w-32 h-32 bg-emerald-400 rounded-full opacity-100 z-0"></div>
+                
+                <div class="relative z-10 w-72 h-72 rounded-full border-4 border-yellow-400 bg-yellow-400 overflow-hidden shadow-2xl">
+                     <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;q=80&amp;w=600" alt="Happy client" class="w-full h-full object-cover transform scale-110">
+                </div>
+            </div>
+
+            <!-- Right Content -->
+            <div class="text-white">
+                <h2 class="text-4xl md:text-5xl font-semibold tracking-tight leading-tight mb-6">
+                    896+ Tailored Solutions for Measurable Success
+                </h2>
+                <p class="text-lg text-slate-400 mb-8 leading-relaxed">
+                    Propel your business forward with our agile, high-performance software solutions. Our team specializes in various technologies, ensuring a perfect match for your unique project needs.
+                </p>
+                <a href="#" class="inline-flex items-center gap-2 bg-emerald-400 text-[#050814] px-8 py-3.5 rounded-full text-sm font-semibold hover:bg-emerald-300 transition-colors">
+                    Realize Your Vision
+                    <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries -->
+    <section class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Our Industries</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">Success Across Every Industry</h2>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="factory" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Production &amp;<br>Heavy Industry</span>
+            </div>
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="briefcase-medical" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Healthcare<br>Sector</span>
+            </div>
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="chef-hat" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Food processing<br>and Food Sales</span>
+            </div>
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="scale" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Legal &amp;<br>Tax Companies</span>
+            </div>
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="building" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Real Estate &amp;<br>Property Management</span>
+            </div>
+            <div class="p-6 rounded-xl border border-slate-100 shadow-sm flex flex-col items-center text-center gap-3 hover:border-slate-300 transition-colors cursor-pointer bg-white">
+                <i data-lucide="paw-print" class="w-8 h-8 text-slate-700" stroke-width="1.5"></i>
+                <span class="text-xs font-semibold text-slate-700">Veterinary<br>Clinics</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Osbix Way (Process) -->
+    <section class="bg-[#050814] py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-20 relative z-10">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">How It Works</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-white mt-3 tracking-tight">How does the "Osbix way" work?</h2>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+            <!-- Step 1 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-56 h-56 rounded-full border border-pink-500/30 bg-[#0A0E24] flex flex-col items-center justify-center p-6 relative hover:border-pink-500 transition-colors group">
+                    <div class="text-4xl font-bold text-white mb-2">1</div>
+                    <h3 class="text-white text-sm font-semibold mb-2">Share Your Business Needs &amp; Challenges</h3>
+                    <p class="text-[10px] text-slate-400 leading-relaxed">
+                        We start with a call or document exchange to understand your goals, pain points, and requirements.
+                    </p>
+                </div>
+            </div>
+            <!-- Step 2 -->
+             <div class="flex flex-col items-center text-center">
+                <div class="w-56 h-56 rounded-full border border-red-500/30 bg-[#0A0E24] flex flex-col items-center justify-center p-6 relative hover:border-red-500 transition-colors group">
+                    <div class="text-4xl font-bold text-white mb-2">2</div>
+                    <h3 class="text-white text-sm font-semibold mb-2">Receive a Tailored Proposal</h3>
+                    <p class="text-[10px] text-slate-400 leading-relaxed">
+                       Within 2-3 days, you'll get a detailed proposal with technical insights, cost estimates, and potential ROI.
+                    </p>
+                </div>
+            </div>
+            <!-- Step 3 -->
+             <div class="flex flex-col items-center text-center">
+                <div class="w-56 h-56 rounded-full border border-blue-500/30 bg-[#0A0E24] flex flex-col items-center justify-center p-6 relative hover:border-blue-500 transition-colors group">
+                    <div class="text-4xl font-bold text-white mb-2">3</div>
+                    <h3 class="text-white text-sm font-semibold mb-2">Opportunity Analysis &amp; Solution Matching</h3>
+                    <p class="text-[10px] text-slate-400 leading-relaxed">
+                        Our specialists conduct a deep dive into your business, evaluating current processes and available resources.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-16 relative z-10">
+            <h3 class="text-xl md:text-2xl text-white font-medium mb-4">You don't sign any contract or pay until you are ready</h3>
+            <p class="text-slate-400 text-sm mb-8">You may come back later and we will start where we finished.</p>
+            <a href="#" class="inline-flex items-center gap-2 bg-emerald-400 text-[#050814] px-8 py-3 rounded-full text-sm font-semibold hover:bg-emerald-300 transition-colors">
+                Get Started
+                <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="bg-white py-16 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-8">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Partnerships</span>
+            <h2 class="text-2xl font-semibold text-slate-900 mt-2 tracking-tight">Trusted by</h2>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-40 grayscale">
+            <!-- Simulated Logos using text for accuracy without external assets, styled to look like logos -->
+            <span class="text-2xl font-bold font-serif italic text-slate-800">Allstate.</span>
+            <div class="flex items-center gap-1 font-bold text-xl text-slate-800"><span class="bg-slate-800 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs">A</span> Smith.</div>
+            <span class="text-2xl font-bold font-serif italic text-slate-800">Allstate.</span>
+            <div class="flex items-center gap-1 font-bold text-xl text-slate-800 italic">AXON</div>
+            <div class="flex items-center gap-1 font-bold text-xl text-slate-800"><span class="bg-slate-800 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs">A</span> Smith.</div>
+            <span class="text-2xl font-bold font-serif italic text-slate-800">Allstate.</span>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Testimonials</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">Why Companies Choose Osbix in 2024</h2>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-center">
+                <div class="flex-1">
+                    <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                        "Osbix transformed the way we operate. Their team quickly understood our unique needs and delivered a powerful web app that reduced our manual work by 60%. We saw ROI in just two months."
+                    </p>
+                    <div>
+                        <div class="font-bold text-slate-900 text-sm">Emily Chen</div>
+                        <div class="text-xs text-slate-400">Operations Director</div>
+                    </div>
+                </div>
+                <div class="w-32 h-32 md:w-40 md:h-40 shrink-0 rounded-xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="Emily" class="w-full h-full object-cover">
+                </div>
+            </div>
+             <!-- Testimonial 2 -->
+             <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col md:flex-row gap-6 items-center">
+                <div class="flex-1">
+                    <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                        "We partnered with Osbix for a custom mobile app and were blown away by the speed and precision of their delivery. Their agile process and ongoing support made them feel like part of our in-house team."
+                    </p>
+                    <div>
+                        <div class="font-bold text-slate-900 text-sm">James Barrett</div>
+                        <div class="text-xs text-slate-400">CEO</div>
+                    </div>
+                </div>
+                <div class="w-32 h-32 md:w-40 md:h-40 shrink-0 rounded-xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="James" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pagination Dots -->
+        <div class="flex justify-center gap-2 mt-8">
+            <div class="w-8 h-2 bg-emerald-400 rounded-full"></div>
+            <div class="w-2 h-2 bg-slate-200 rounded-full"></div>
+            <div class="w-2 h-2 bg-slate-200 rounded-full"></div>
+        </div>
+    </section>
+
+    <!-- About Tabs Section -->
+    <section class="bg-white py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center mb-10">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">About Us</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">Learn About Osbix</h2>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex justify-center border-b border-slate-200 mb-12">
+                <button class="px-8 py-3 text-sm font-medium text-slate-500 hover:text-slate-800">About Our Company</button>
+                <button class="px-8 py-3 text-sm font-medium text-slate-500 hover:text-slate-800">Why Choose Us?</button>
+                <button class="px-8 py-3 text-sm font-medium text-slate-900 border-b-2 border-emerald-400">Our Philosophy &amp; Mission</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold text-slate-900 mb-4">Our Philosophy &amp; Mission</h3>
+                    <p class="text-sm text-slate-500 mb-4 leading-relaxed">
+                        Welcome to Osbix – Your Partner in Digital Transformation. At Osbix, we empower businesses with cutting-edge digital solutions tailored to their needs. From custom software and mobile &amp; web apps to AI-powered automation and cybersecurity.
+                    </p>
+                    <p class="text-sm text-slate-500 mb-6 leading-relaxed">
+                        We don't just build software—we create scalable solutions that evolve with your business. Our expert team understands your challenges, ensuring each project becomes a milestone in your digital transformation journey.
+                    </p>
+                    <p class="text-sm text-slate-500 mb-8">Let's turn your vision into reality with smart, strategic technology.</p>
+                    <a href="#" class="inline-flex items-center gap-2 bg-emerald-400 text-[#050814] px-6 py-2.5 rounded-full text-xs font-semibold hover:bg-emerald-300 transition-colors">
+                        See Our Work
+                        <i data-lucide="arrow-up-right" class="w-3 h-3" stroke-width="1.5"></i>
+                    </a>
+                </div>
+                <div class="relative flex justify-center">
+                     <!-- Shapes behind image -->
+                     <div class="absolute bottom-0 w-64 h-32 bg-orange-400 rounded-t-full opacity-90 -mb-4"></div>
+                     <div class="absolute top-10 right-0 w-24 h-24 bg-emerald-400 rounded-full opacity-90"></div>
+                     <div class="absolute w-56 h-56 bg-yellow-400 rounded-full z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                     
+                     <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="Philosophy" class="relative z-10 w-64 h-auto drop-shadow-xl mask-image-b">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="bg-[#050814] py-16 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10">
+                <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Statistics</span>
+                <h2 class="text-2xl font-semibold mt-2 tracking-tight">Osbix Statistics Achievements</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-10 gap-x-8 border-t border-slate-800 pt-10">
+                <div>
+                    <div class="text-4xl font-bold mb-1">16 <span class="text-sm font-normal text-slate-400">Hours</span></div>
+                    <div class="text-xs text-slate-500">Free consultation per client</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">20 <span class="text-sm font-normal text-slate-400">Companies</span></div>
+                    <div class="text-xs text-slate-500">In the portfolio</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">2 <span class="text-sm font-normal text-slate-400">Days</span></div>
+                    <div class="text-xs text-slate-500">Shortest implementation time</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">3 <span class="text-sm font-normal text-slate-400">Months</span></div>
+                    <div class="text-xs text-slate-500">To launch a large venture</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">10 <span class="text-sm font-normal text-slate-400">People</span></div>
+                    <div class="text-xs text-slate-500">Involved in our projects</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">500 <span class="text-sm font-normal text-slate-400">Hours</span></div>
+                    <div class="text-xs text-slate-500">Saved for clients</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">150</div>
+                    <div class="text-xs text-slate-500">Created automation scenarios</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-1">15 <span class="text-sm font-normal text-slate-400">Years</span></div>
+                    <div class="text-xs text-slate-500">Experience in automation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-slate-50 py-24">
+        <div class="max-w-3xl mx-auto px-6 text-center mb-12">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">FAQ</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+            <div class="lg:col-span-2 space-y-4">
+                <details class="group bg-white rounded-lg border border-slate-200 open:border-emerald-200 transition-colors">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 font-semibold text-sm text-slate-800 list-none">
+                        How do you ensure the quality and security of the software developed?
+                        <i data-lucide="plus" class="w-4 h-4 text-slate-400 group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-4 h-4 text-emerald-500 hidden group-open:block"></i>
+                    </summary>
+                    <div class="p-5 pt-0 text-xs text-slate-500 leading-relaxed">
+                        We follow strict testing protocols including unit testing, integration testing, and security audits to ensure robust deliverables.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-lg border border-slate-200 open:border-emerald-200 transition-colors" open="">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 font-semibold text-sm text-slate-800 list-none">
+                        What is your development process?
+                        <i data-lucide="plus" class="w-4 h-4 text-slate-400 group-open:hidden"></i>
+                        <i data-lucide="x" class="w-4 h-4 text-slate-400 hidden group-open:block"></i>
+                    </summary>
+                    <div class="p-5 pt-0 text-xs text-slate-500 leading-relaxed">
+                        Here, the answer would detail the quality assurance processes, security protocols, and testing methodologies used to ensure robust and secure software.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-lg border border-slate-200 open:border-emerald-200 transition-colors">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 font-semibold text-sm text-slate-800 list-none">
+                        What is your pricing model? Do you work on fixed prices or Time &amp; Material?
+                        <i data-lucide="plus" class="w-4 h-4 text-slate-400 group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-4 h-4 text-emerald-500 hidden group-open:block"></i>
+                    </summary>
+                </details>
+
+                <details class="group bg-white rounded-lg border border-slate-200 open:border-emerald-200 transition-colors">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 font-semibold text-sm text-slate-800 list-none">
+                        How do you ensure the quality and security of the software developed?
+                        <i data-lucide="plus" class="w-4 h-4 text-slate-400 group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-4 h-4 text-emerald-500 hidden group-open:block"></i>
+                    </summary>
+                </details>
+
+                 <details class="group bg-white rounded-lg border border-slate-200 open:border-emerald-200 transition-colors">
+                    <summary class="flex justify-between items-center cursor-pointer p-5 font-semibold text-sm text-slate-800 list-none">
+                         What is your pricing model? Do you work on fixed prices or Time &amp; Material?
+                        <i data-lucide="plus" class="w-4 h-4 text-slate-400 group-open:hidden"></i>
+                        <i data-lucide="minus" class="w-4 h-4 text-emerald-500 hidden group-open:block"></i>
+                    </summary>
+                </details>
+            </div>
+            <div class="flex justify-center">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="Thinking woman" class="w-64 h-auto mix-blend-multiply">
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-12">
+            <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Latest News &amp; Blog</span>
+            <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 mt-3 tracking-tight">Read Our latest news &amp; Blog</h2>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Featured Post -->
+            <div class="relative rounded-2xl overflow-hidden group h-96">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Eye Tech" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-8 flex flex-col justify-end text-white">
+                    <div class="text-xs font-medium text-slate-300 mb-2">January 28, 2024</div>
+                    <h3 class="text-2xl font-semibold mb-4">Osbix IT Service case Accelerating to Business fly success Tech</h3>
+                    <a href="#" class="inline-flex items-center text-sm font-medium hover:text-emerald-400 transition-colors">Read More <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Side Posts -->
+            <div class="flex flex-col gap-6">
+                <!-- Item -->
+                <div class="flex gap-4 items-start pb-6 border-b border-slate-100">
+                    <div class="flex-1">
+                        <div class="text-xs text-slate-400 mb-1">January 28, 2024</div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-2 hover:text-emerald-500 cursor-pointer">Osbix IT Service case Accelerating to Business fly success Tech</h4>
+                         <a href="#" class="inline-flex items-center text-xs font-medium text-slate-500 hover:text-emerald-500 transition-colors">Read More <i data-lucide="arrow-up-right" class="w-3 h-3 ml-1"></i></a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="Blog Thumb" class="w-24 h-24 rounded-lg object-cover">
+                </div>
+                <!-- Item -->
+                <div class="flex gap-4 items-start pb-6 border-b border-slate-100">
+                    <div class="flex-1">
+                        <div class="text-xs text-slate-400 mb-1">January 28, 2024</div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-2 hover:text-emerald-500 cursor-pointer">Osbix IT Service case Accelerating to Business fly success Tech</h4>
+                         <a href="#" class="inline-flex items-center text-xs font-medium text-slate-500 hover:text-emerald-500 transition-colors">Read More <i data-lucide="arrow-up-right" class="w-3 h-3 ml-1"></i></a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="Blog Thumb" class="w-24 h-24 rounded-lg object-cover">
+                </div>
+                <!-- Item -->
+                <div class="flex gap-4 items-start">
+                    <div class="flex-1">
+                        <div class="text-xs text-slate-400 mb-1">January 28, 2024</div>
+                        <h4 class="font-semibold text-slate-900 text-sm mb-2 hover:text-emerald-500 cursor-pointer">Osbix IT Service case Accelerating to Business fly success Tech</h4>
+                         <a href="#" class="inline-flex items-center text-xs font-medium text-slate-500 hover:text-emerald-500 transition-colors">Read More <i data-lucide="arrow-up-right" class="w-3 h-3 ml-1"></i></a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="Blog Thumb" class="w-24 h-24 rounded-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="bg-slate-50 pt-24 pb-0">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24">
+            <!-- Left Info -->
+            <div>
+                <span class="text-emerald-500 font-semibold text-xs tracking-wider uppercase">Contact Us</span>
+                <h2 class="text-3xl font-semibold text-slate-900 mt-3 mb-6 tracking-tight">Your Partner in Digital Transformation</h2>
+                <p class="text-sm text-slate-500 mb-10 leading-relaxed">
+                    Embark on your journey of digital transformation with Osbix. Reach out to us to discover how our tailor made software solutions can elevate your business.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="phone-call" class="w-5 h-5" stroke-width="1.5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-500">Call for inquiry</div>
+                            <div class="font-semibold text-lg text-slate-900">+1 254 7854 6582</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="mail" class="w-5 h-5" stroke-width="1.5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-500">Send Us email</div>
+                            <div class="font-semibold text-lg text-slate-900">Hello@gmail.com</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="bg-[#0F1226] p-8 rounded-2xl text-white shadow-xl">
+                <h3 class="text-xl font-semibold mb-2">Need help for project</h3>
+                <p class="text-xs text-slate-400 mb-6">We are ready to help your next project, let's work together</p>
+                
+                <form class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Full Name</label>
+                            <div class="relative">
+                                <input type="text" placeholder="Enter Name" class="w-full bg-[#1E2235] border border-slate-700 rounded-lg py-2.5 px-4 text-sm focus:outline-none focus:border-emerald-500 placeholder-slate-500">
+                                <i data-lucide="user" class="absolute right-3 top-2.5 w-4 h-4 text-slate-500"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Email</label>
+                            <div class="relative">
+                                <input type="email" placeholder="Enter Email" class="w-full bg-[#1E2235] border border-slate-700 rounded-lg py-2.5 px-4 text-sm focus:outline-none focus:border-emerald-500 placeholder-slate-500">
+                                <i data-lucide="mail" class="absolute right-3 top-2.5 w-4 h-4 text-slate-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-xs text-slate-400 mb-1">Choose service</label>
+                        <div class="relative">
+                            <select class="w-full bg-[#1E2235] border border-slate-700 rounded-lg py-2.5 px-4 text-sm focus:outline-none focus:border-emerald-500 text-slate-400 appearance-none">
+                                <option>Software Development</option>
+                            </select>
+                            <i data-lucide="chevron-down" class="absolute right-3 top-2.5 w-4 h-4 text-slate-500"></i>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs text-slate-400 mb-1">Message</label>
+                        <textarea placeholder="Type your message.." rows="4" class="w-full bg-[#1E2235] border border-slate-700 rounded-lg py-2 px-4 text-sm focus:outline-none focus:border-emerald-500 placeholder-slate-500"></textarea>
+                    </div>
+
+                    <div class="flex justify-between items-center pt-2">
+                        <div class="flex items-center gap-2">
+                             <div class="w-6 h-6 rounded-full border border-yellow-400 border-t-emerald-400 rotate-45"></div>
+                             <span class="text-lg font-semibold tracking-tight">osbix</span>
+                        </div>
+                        <button class="bg-emerald-400 text-[#050814] px-6 py-2 rounded-full text-xs font-bold hover:bg-emerald-300 transition-colors">
+                            Let's make it happen
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Yellow Banner -->
+        <div class="bg-[#FACC15] py-12 text-center relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2">Ready to Transform Your Business?</h2>
+                <p class="text-xs font-medium text-slate-800 mb-6 max-w-xl mx-auto">Let's build software that reduces your costs and boosts your profits. Whether it's a mobile app, web solution, or automation — we've got you covered.</p>
+                <a href="#" class="inline-flex items-center gap-2 bg-emerald-400 text-[#050814] px-6 py-2.5 rounded-full text-xs font-bold hover:bg-emerald-300 transition-colors shadow-sm">
+                    Get Started Now
+                    <i data-lucide="arrow-up-right" class="w-3 h-3" stroke-width="1.5"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <footer class="bg-[#050814] text-slate-400 py-16 text-sm">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 text-white mb-6">
+                        <div class="w-8 h-8 rounded-full border-4 border-yellow-400 border-t-emerald-400 border-r-blue-500 border-b-purple-500 rotate-45"></div>
+                        <span class="text-2xl font-semibold tracking-tight">osbix</span>
+                    </div>
+                    <div class="flex gap-4 mb-8">
+                         <a href="#" class="text-slate-400 hover:text-white"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                         <a href="#" class="text-slate-400 hover:text-white"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                         <a href="#" class="text-slate-400 hover:text-white"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                         <a href="#" class="text-slate-400 hover:text-white"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                         <a href="#" class="text-slate-400 hover:text-white"><i data-lucide="dribbble" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Solutions</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#" class="hover:text-emerald-400">Managed Services</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">IT Consulting &amp; Advisory</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Cybersecurity</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Web Development</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Mobile Development</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Cloud Service</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Network Connectivity</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">ERP Solutions</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#" class="hover:text-emerald-400">About Us</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Why Us</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Team</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Careers</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Partners &amp; Certifications</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Reviews &amp; Awards</a></li>
+                         <li><a href="#" class="hover:text-emerald-400">Careers</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Blog</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">Events</a></li>
+                        <li><a href="#" class="hover:text-emerald-400">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-white font-semibold mb-4">Subscribe to our newsletter</h4>
+                    <div class="flex items-center bg-[#1E2235] border border-slate-700 rounded-full p-1 pl-4 mb-4">
+                        <input type="email" placeholder="Enter Email" class="bg-transparent w-full text-xs text-white focus:outline-none placeholder-slate-500">
+                        <button class="bg-[#FACC15] text-black px-4 py-2 rounded-full text-xs font-bold hover:bg-yellow-300">Send</button>
+                    </div>
+                    <p class="text-[10px] text-slate-500 leading-relaxed">
+                        By pressing this button you're agreeing to the <a href="#" class="underline text-slate-400">Privacy Policy</a> and specific mentioned process my personal date for the purposes specified in the privacy policy.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <span class="text-slate-400">Reviewed On</span>
+                    <span class="font-bold text-white text-lg font-serif">Clutch</span>
+                    <div class="flex text-yellow-500">
+                         <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                         <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                         <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                         <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                         <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                    </div>
+                    <span class="text-slate-500 ml-1">31 Reviews</span>
+                </div>
+                
+                <div class="flex gap-8 text-slate-500 text-[10px]">
+                    <div class="border-l border-slate-700 pl-4">
+                        4517 Washington Ave. Manchester,<br> Kentucky, 39495
+                    </div>
+                    <div class="border-l border-slate-700 pl-4">
+                        <div class="flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> 1-800-5500-528</div>
+                        <div class="flex items-center gap-1"><i data-lucide="mail" class="w-3 h-3"></i> Office@technologia.com</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </section>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
